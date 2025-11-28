@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kursy komputerowe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="page">
+
+    <header class="site-header">
+      <div class="header-top">Witryna internetowa</div>
+
+      <button id="theme-toggle" aria-label="Zmień motyw">Dark mode</button>
+
+      <div class="banner-wrap" role="banner" aria-label="Baner kursów">
+        <img class="banner-img" src="klawiatura.jpg" alt="Baner: kursy komputerowe">
+        <div class="banner-title">Kursy komputerowe</div>
+      </div>
+    </header>
+
+    <nav class="main-nav" role="navigation" aria-label="Główne menu">
+      <a class="nav-btn" href="#">Strona główna</a>
+      <a class="nav-btn" href="#">Koszt rat</a>
+      <a class="nav-btn" href="#">Nasz partner</a>
+    </nav>
+
+    <main class="container">
+      <section class="courses" aria-labelledby="courses-h">
+        <h2 id="courses-h">Kursy komputerowe - programowanie</h2>
+
+        <table class="kursy">
+          <thead>
+            <tr>
+              <th>Nazwa</th>
+              <th>Liczba godzin</th>
+              <th>Cena</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Kurs React.js</td>
+              <td>220</td>
+              <td>5000</td>
+            </tr>
+            <tr>
+              <td>Kurs JavaScript</td>
+              <td>150</td>
+              <td>3000</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="contact" aria-labelledby="contact-h">
+        <h2 id="contact-h">Adres do korespondencji</h2>
+        <ul>
+          <li>Adres: Katowice, ul. Mariacka 5</li>
+          <li>Telefon: 32 868 88 88</li>
+          <li><a href="mailto:kontakt@kursy.pl">skontaktuj się</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      Autor strony: 000000000000
+    </footer>
+
+  </div>
+
+  <script src="klawiatura.js"></script>
+
+</body>
+</html>
